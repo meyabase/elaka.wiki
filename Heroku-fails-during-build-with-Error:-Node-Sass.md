@@ -40,3 +40,5 @@ So on 16 December 2016, Heroku [changed](https://devcenter.heroku.com/changelog-
 >   ...
 > }
 > ```
+
+* Deploy!
